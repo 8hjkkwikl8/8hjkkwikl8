@@ -18,7 +18,21 @@ I build traceable and reproducible AI applications with explicit safety boundari
 
 ### [DeepScope](https://github.com/8hjkkwikl8/deepscope)
 
-多智能体深度研究助手，覆盖规划、研究、批判与写作；提供 SSE 实时事件流、事件去重和来源编号引用校验。
+多智能体深度研究助手，覆盖规划、研究、批判与写作；提供 SSE 实时事件流、事件去重和来源编号引用校验。包含 17 项测试与 6/6 离线流程评测。
+
+## 开源贡献 / Open Source
+
+### [pypa/pipx](https://github.com/pypa/pipx)
+
+修复非 ASCII `PIPX_HOME` 下虚拟环境无法启动的问题（[PR #2462](https://github.com/pypa/pipx/pull/2462)，已合并）。根因是 Python 3.11 的 `site` 模块按 locale 解码 `.pth`，与 UTF-8 mode 下的写入编码不一致；改动统一读写编码并补充回归测试。
+
+### [python-poetry/poetry-core](https://github.com/python-poetry/poetry-core)
+
+修复大写 PEP 440 标签解析（[PR #1000](https://github.com/python-poetry/poetry-core/pull/1000)，审核中）：`1.0RC1` 现在与 `1.0rc1` 等价，覆盖 pre-release、post-release 与 dev 三种拼写。
+
+## 技术栈 / Stack
+
+Python · FastAPI · SQLite · pytest · GitHub Actions · BM25 / 字符 n-gram · SSE · RAG 评测
 
 ## 工程原则 / Engineering Principles
 
